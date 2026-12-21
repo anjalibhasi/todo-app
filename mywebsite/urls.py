@@ -26,6 +26,8 @@ urlpatterns = [
     path('',include('todo.urls')),
     path('delete/<int:task_id>/', views.delete_task, name='delete_task'),
     path('toggle/<int:task_id>/', views.toggle_task, name='toggle_task'),
-   
-     path('day/<str:date_str>/', views.day_tasks, name='day_tasks'),
+    path('calendar/', views.home, name='home'),
+    path('logout/', views.logout_view, name='logout'),
+
+    path('day/<str:date_str>/', views.day_tasks, name='day_tasks'),
 ]
