@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anjali's Calendar</title>
+    <script src="https://jsdelivr.net"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+        body { background: #ffe6f2; color: #333; padding: 30px 20px; }
+        h1 { text-align: center; color: #d63384; margin-bottom: 10px; font-size: 2rem; }
+        p.subtitle { text-align: center; color: #777; margin-bottom: 25px; }
+        .calendar-card {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 6px 20px rgba(214, 51, 132, 0.12);
+        }
+        .fc-daygrid-day { cursor: pointer; transition: background 0.2s; }
+        .fc-daygrid-day:hover { background: #fff0f6 !important; }
+        .fc .fc-button-primary { background-color: #d63384; border-color: #d63384; }
+        .fc .fc-button-primary:hover { background-color: #b8256f; border-color: #b8256f; }
+        .fc-toolbar-title { color: #d63384; font-size: 1.4rem !important; }
+        footer { text-align: center; margin-top: 30px; color: #d63384; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <h1>📅 MY TASK CALENDAR</h1>
+    <p class="subtitle">Click on any date to view or add tasks for that day</p>
+
+    <div class="calendar-card">
+        <div id="calendar"></div>
+    </div>
+
+    <footer>Made by Anjali ❤️</footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var calendarEl = document.getElementById('calendar');
+            var calendar = new FullCalendar.Calendar(calendarEl, {
+                initialView: 'dayGridMonth',
+                height: 580,
+                dateClick: function(info) {
+                    window.location.href = '/day/' + info.dateStr + '/';
+                }
+            });
+            calendar.render();
+        });
+    </script>
+</body>
+</html>
