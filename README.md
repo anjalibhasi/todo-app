@@ -3,6 +3,7 @@
 A simple and intuitive Todo application to help you organize, track, and manage your daily tasks efficiently.
 
 **Live Demo:** https://anjalibhasi.pythonanywhere.com/
+
 **Demo Login:**'demo'/ 'demo12345'
 
 ## Features
@@ -23,7 +24,7 @@ A simple and intuitive Todo application to help you organize, track, and manage 
 
 ## 🚀 How to Run Locally
 ``` bash
-# 1.Clone the Repo
+# 1.Clone the Repo https://github.com/anjalibhasi/todo-app/
 git clone 
 cd todo-app
 # 2. Install dependencies
