@@ -4,7 +4,7 @@ A simple and intuitive Todo application to help you organize, track, and manage 
 
 **Live Demo:** https://anjalibhasi.pythonanywhere.com/
 
-**Demo Login:**'demo'/ 'demo12345'
+**Demo Login:**'Demo'/ 'demo12345'
 
 ## Features
 
