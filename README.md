@@ -2,6 +2,9 @@
 
 A simple and intuitive Todo application to help you organize, track, and manage your daily tasks efficiently.
 
+**Live Demo:**https://anjalibhasi.pythonanywhere.com/
+**Demo Login:**'demo'/ 'demo12345'
+
 ## Features
 
 - Add new tasks
@@ -15,4 +18,19 @@ A simple and intuitive Todo application to help you organize, track, and manage 
 
 - **Frontend:** HTML, CSS, JavaScript **
 - **Backend / Storage:** Local Storage *python Django*
+- **Database:** SQLite
+- **Deployment:** PythonAnywhere
+
+## 🚀 How to Run Locally
+``` bash
+# 1.Clone the Repo
+git clone 
+cd todo-app
+# 2. Install dependencies
+pip install -r requirements.txt
+# 3. Run migrations
+python manage.py makemigrations
+python manage.py migrate
+# 4. Run server
+python manage.py runserver
 
